@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090e1b">
+  <title>Smooth Sliding Login / Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Smooth sliding Login/Register</h1>
+
+    <section class="auth-card" id="authCard" aria-label="Login and registration">
+      <div class="forms">
+        <form class="form-panel login-form" id="loginForm">
+          <div class="form-heading">
+            <h2>Welcome Back</h2>
+            <p>Sign in to continue your journey</p>
+          </div>
+          <div class="input-group">
+            <input type="email" id="login-email" placeholder=" " autocomplete="email" required>
+            <label for="login-email">Email Address</label>
+          </div>
+          <div class="input-group">
+            <input type="password" id="login-pass" placeholder=" " autocomplete="current-password" required>
+            <label for="login-pass">Password</label>
+          </div>
+          <a class="forgot" href="#forgot">Forgot your password?</a>
+          <button class="btn-submit" type="submit">Sign In</button>
+          <p class="mobile-switch">Don't have an account? <button type="button" data-show="register">Sign up</button></p>
+        </form>
+
+        <form class="form-panel register-form" id="registerForm">
+          <div class="form-heading">
+            <h2>Create Account</h2>
+            <p>Start your journey with us today</p>
+          </div>
+          <div class="input-group">
+            <input type="text" id="reg-name" placeholder=" " autocomplete="name" required>
+            <label for="reg-name">Full Name</label>
+          </div>
+          <div class="input-group">
+            <input type="email" id="reg-email" placeholder=" " autocomplete="email" required>
+            <label for="reg-email">Email Address</label>
+          </div>
+          <div class="input-group">
+            <input type="password" id="reg-pass" placeholder=" " autocomplete="new-password" minlength="6" required>
+            <label for="reg-pass">Password</label>
+          </div>
+          <button class="btn-submit" type="submit">Sign Up</button>
+          <p class="mobile-switch">Already have an account? <button type="button" data-show="login">Sign in</button></p>
+        </form>
+      </div>
+
+      <div class="overlay-container" aria-hidden="false">
+        <div class="overlay">
+          <div class="overlay-panel overlay-left">
+            <h2>One of us?</h2>
+            <p>If you already have an account, just sign in to pick up where you left off.</p>
+            <button class="btn-ghost" id="showLogin" type="button">Sign In</button>
+          </div>
+          <div class="overlay-panel overlay-right">
+            <h2>New Here?</h2>
+            <p>Join our community and start your journey with us today.</p>
+            <button class="btn-ghost" id="showRegister" type="button">Sign Up</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <p class="footnote">A smooth, responsive authentication UI concept</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
